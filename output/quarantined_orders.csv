@@ -1,0 +1,3 @@
+order_id,drug_code,hcp_name,territory,vials_qty,unit_price_usd,rebate_pct,order_date,order_status,rejection_reason
+ORD-1003,DRG-NEU-04,DR. MEERA IYER,WEST,8,420.0,35.0,2026-12-12,PENDING,REBATE_OUT_OF_RANGE
+ORD-1004,DRG-CRD-03,DR. VIKRAM RAO,EAST,-4,150.0,5.0,2026-12-13,DELIVERED,INVALID_QTY

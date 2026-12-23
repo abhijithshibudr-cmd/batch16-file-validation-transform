@@ -1,0 +1,42 @@
+2026-12-23 10:24:31,930 | INFO | validate_clean_transform.py started at 23-12-2026 10:24:31
+2026-12-23 10:24:31,930 | INFO | Starting validation and transformation process.
+2026-12-23 10:24:32,101 | INFO | Database engine initialized successfully.
+2026-12-23 10:24:32,101 | INFO | STEP 1: Initializing database table.
+2026-12-23 10:24:32,214 | INFO | Table stg_clean_pharmacy_orders verified successfully.
+2026-12-23 10:24:32,214 | INFO | Incoming CSV files discovered: 2
+2026-12-23 10:24:32,214 | INFO | STEP 2: Validating incoming file: empty_corrupt.csv
+2026-12-23 10:24:32,214 | WARNING | File rejected: empty_corrupt.csv | Reason: Undersized file: 18 bytes is below the minimum of 50 bytes.
+2026-12-23 10:24:32,215 | INFO | File moved successfully: /Users/abhi/Documents/Agilisium Pretraining Documents/batch16-validation-transfom/data/rejected/empty_corrupt.csv
+2026-12-23 10:24:32,215 | INFO | STEP 2: Validating incoming file: pharmacy_orders_20261215.csv
+2026-12-23 10:24:32,217 | INFO | File validation passed: pharmacy_orders_20261215.csv
+2026-12-23 10:24:32,218 | INFO | STEP 3: Cleaning and transforming records.
+2026-12-23 10:24:32,221 | INFO | Duplicate records dropped: 1
+2026-12-23 10:24:32,221 | INFO | STEP 4: Applying business validation rules.
+2026-12-23 10:24:32,223 | WARNING | Records sent to quarantine: 2
+2026-12-23 10:24:32,223 | INFO | Valid records after business validation: 4
+2026-12-23 10:24:32,223 | INFO | STEP 5: Filtering cancelled orders.
+2026-12-23 10:24:32,223 | INFO | Cancelled orders filtered: 1
+2026-12-23 10:24:32,223 | INFO | STEP 6: Calculating commercial revenue metrics.
+2026-12-23 10:24:32,224 | INFO | Gross and net revenue calculated successfully.
+2026-12-23 10:24:32,224 | INFO | STEP 7: Saving quarantined records.
+2026-12-23 10:24:32,225 | INFO | 2 quarantined records saved to /Users/abhi/Documents/Agilisium Pretraining Documents/batch16-validation-transfom/output/quarantined_orders.csv.
+2026-12-23 10:24:32,225 | INFO | STEP 8: Loading clean records into database.
+2026-12-23 10:24:32,298 | INFO | 3 clean records loaded into database.
+2026-12-23 10:24:32,298 | INFO | STEP 10: Archiving processed files.
+2026-12-23 10:24:32,299 | INFO | File moved successfully: /Users/abhi/Documents/Agilisium Pretraining Documents/batch16-validation-transfom/data/archive/pharmacy_orders_20261215.csv
+2026-12-23 10:24:32,299 | INFO | Successfully archived files: 1
+2026-12-23 10:24:32,299 | INFO | STEP 9: Performing reconciliation audit.
+2026-12-23 10:24:32,299 | INFO | -------------------------------------------
+2026-12-23 10:24:32,299 | INFO | RECONCILIATION SUMMARY
+2026-12-23 10:24:32,299 | INFO | -------------------------------------------
+2026-12-23 10:24:32,299 | INFO | Source rows processed: 7
+2026-12-23 10:24:32,299 | INFO | Clean rows loaded: 3
+2026-12-23 10:24:32,299 | INFO | Quarantined rows: 2
+2026-12-23 10:24:32,299 | INFO | Duplicate rows dropped: 1
+2026-12-23 10:24:32,299 | INFO | Cancelled rows filtered: 1
+2026-12-23 10:24:32,299 | INFO | Total accounted rows: 7
+2026-12-23 10:24:32,299 | INFO | RECONCILIATION PASSED: 7 = 3 + 2 + 1 + 1
+2026-12-23 10:24:32,299 | INFO | -------------------------------------------
+2026-12-23 10:24:32,299 | INFO | Main execution completed successfully.
+2026-12-23 10:24:32,299 | INFO | Database engine disposed successfully.
+2026-12-23 10:24:32,299 | INFO | validate_clean_transform.py completed at 23-12-2026 10:24:32
